@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College Event Announcement</title>  <!-- Internal CSS for styling -->  <style>
+    /* --------- Global Styles --------- */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* --------- Header Section --------- */
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+    }
+
+    /* --------- Main Container --------- */
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* --------- Event Details Layout (Flexbox) --------- */
+    .event-details {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+
+    .event-details div {
+      flex: 1;
+      padding: 15px;
+      background: #ecf0f1;
+      border-radius: 6px;
+    }
+
+    .event-details h3 {
+      margin-bottom: 8px;
+      color: #2c3e50;
+    }
+
+    /* --------- Description Section --------- */
+    .description {
+      margin-bottom: 30px;
+    }
+
+    .description h2 {
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    /* --------- Schedule Section (CSS Grid) --------- */
+    .schedule {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .schedule div {
+      background: #dfe6e9;
+      padding: 15px;
+      border-radius: 6px;
+      text-align: center;
+    }
+
+    .schedule h4 {
+      margin-bottom: 5px;
+    }
+
+    /* --------- Footer --------- */
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      padding: 15px;
+      background: #2c3e50;
+      color: white;
+    }
+
+    /* --------- Responsive Design (Media Query) --------- */
+    @media (max-width: 768px) {
+      .event-details {
+        flex-direction: column;
+      }
+
+      .schedule {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style></head><body>
+  <!-- Header -->
+  <header>
+    <h1>College Tech Fest 2025</h1>
+    <p>Innovate • Learn • Celebrate</p>
+  </header>  <!-- Main Content -->  <main class="container"><!-- Event Details -->
+<section class="event-details">
+  <div>
+    <h3>📅 Date</h3>
+    <p>25th January 2025</p>
+  </div>
+  <div>
+    <h3>⏰ Time</h3>
+    <p>10:00 AM – 4:00 PM</p>
+  </div>
+  <div>
+    <h3>📍 Venue</h3>
+    <p>Main Auditorium, ABC College</p>
+  </div>
+</section>
+
+<!-- Event Description -->
+<section class="description">
+  <h2>About the Event</h2>
+  <p>
+    College Tech Fest 2025 is a grand technical event organized by the
+    Department of Computer Science. The event includes coding contests,
+    technical workshops, guest lectures, and fun activities for students.
+    It is designed to encourage innovation, teamwork, and learning.
+  </p>
+</section>
+
+<!-- Event Schedule -->
+<section>
+  <h2>Event Schedule</h2>
+  <div class="schedule">
+    <div>
+      <h4>10:00 AM</h4>
+      <p>Inauguration Ceremony</p>
+    </div>
+    <div>
+      <h4>11:00 AM</h4>
+      <p>Coding Competition</p>
+    </div>
+    <div>
+      <h4>2:00 PM</h4>
+      <p>Guest Lecture</p>
+    </div>
+  </div>
+</section>
+
+  </main>  <!-- Footer -->  <footer>
+    <p>© 2025 ABC College | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
